@@ -196290,13 +196290,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3650445925540180419}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.076109864, y: 0.7762116, z: -0.09117675, w: 0.6191846}
-  m_LocalPosition: {x: -66.13081, y: 39.8, z: 15.6}
+  m_LocalRotation: {x: 0.11905462, y: 0.61256534, z: -0.08813063, w: 0.77641654}
+  m_LocalPosition: {x: -54.3, y: 40.7, z: -10.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 13.639, y: 102.878, z: 0.309}
+  m_LocalEulerAnglesHint: {x: 17.028, y: 76.625, z: 0.54}
 --- !u!199 &7101643461657921234
 ParticleSystemRenderer:
   serializedVersion: 6
@@ -196841,7 +196841,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4517060229792686577}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d1c4e0b1822b495aa52bc52839ecb30, type: 3}
   m_Name: 
@@ -196856,9 +196856,9 @@ MonoBehaviour:
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 0}
+  m_Model: {fileID: 5022602860645237092, guid: 11a7c28d5f6304746bc845cecec0827e, type: 3}
   m_InferenceDevice: 0
-  m_BehaviorType: 0
+  m_BehaviorType: 2
   m_BehaviorName: MoveToGoal
   TeamId: 0
   m_UseChildSensors: 1
@@ -197016,6 +197016,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: CameraEffects
       objectReference: {fileID: 0}
+    - target: {fileID: 1731897012775758191, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -54.30001
+      objectReference: {fileID: 0}
+    - target: {fileID: 1731897012775758191, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 36.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1731897012775758191, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -10.1
+      objectReference: {fileID: 0}
     - target: {fileID: 2873111624871721139, guid: a4aff0edcea123a409ada4ba2423d3a4,
         type: 3}
       propertyPath: mainCamera
@@ -197076,6 +197091,21 @@ PrefabInstance:
       propertyPath: transformToFollow
       value: 
       objectReference: {fileID: 6920024626380724497}
+    - target: {fileID: 8850818929199494521, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 120.81795
+      objectReference: {fileID: 0}
+    - target: {fileID: 8850818929199494521, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 36.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8850818929199494521, guid: a4aff0edcea123a409ada4ba2423d3a4,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 31.537672
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
