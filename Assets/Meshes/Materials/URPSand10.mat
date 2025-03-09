@@ -13,7 +13,6 @@ Material:
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - USE_FOG
-  - USE_LOW
   - USE_RT
   m_InvalidKeywords:
   - USE_LS
@@ -381,7 +380,7 @@ Material:
     - _USEDECAL: 0
     - _USEFOG: 1
     - _USEINTER: 0
-    - _USELOW: 1
+    - _USELOW: 0
     - _USERT: 1
     - _USEWC: 0
     - _USEWT: 0
