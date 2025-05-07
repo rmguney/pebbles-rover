@@ -5756,7 +5756,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &44661060
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5785,18 +5785,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -5818,9 +5818,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 527077587}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -11048,7 +11047,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &86802388
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11077,18 +11076,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -11110,9 +11109,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 1006474361}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -26592,7 +26590,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &187369106
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26621,18 +26619,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -26654,9 +26652,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 645696871}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -388461,7 +388458,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &319630976
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -388490,18 +388487,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -388523,9 +388520,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 1274810031}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -406816,7 +406812,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &600845641
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -406845,18 +406841,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -406878,9 +406874,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 856446216}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -409606,7 +409601,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &811859040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -409635,18 +409630,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -409668,9 +409663,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 910679921}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -631655,18 +631649,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -631688,9 +631682,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 1000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 161684202}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -638047,7 +638040,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &1157155731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -638076,18 +638069,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -638109,9 +638102,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 883149376}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -828469,7 +828461,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
+  MaxStep: 1000
 --- !u!114 &1347841082
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -828498,18 +828490,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 0
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -828531,9 +828523,8 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 5000
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  MaxStep: 0
+  targetTransform: {fileID: 880764664}
   winMaterial: {fileID: 2100000, guid: d61d98482498f0e40ae43d5c30155019, type: 2}
   loseMaterial: {fileID: 2100000, guid: ea51f3bf20bf79d4b97d3303c67a6789, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}

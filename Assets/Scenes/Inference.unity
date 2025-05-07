@@ -761,7 +761,7 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.2
+  m_Radius: 0.25
   m_Height: 0.6
   m_Direction: 1
   m_Center: {x: 0.25, y: 1.3, z: 0.47}
@@ -6220,7 +6220,7 @@ MonoBehaviour:
   agentParameters:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
-  MaxStep: 0
+  MaxStep: 1000
 --- !u!33 &2089972297518106919
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -12144,7 +12144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  DecisionPeriod: 5
+  DecisionPeriod: 3
   DecisionStep: 0
   TakeActionsBetweenDecisions: 1
 --- !u!23 &4718029832991425158
@@ -195865,18 +195865,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_BrainParameters:
-    VectorObservationSize: 13
+    VectorObservationSize: 17
     NumStackedVectorObservations: 1
     m_ActionSpec:
       m_NumContinuousActions: 2
-      BranchSizes: 030000000300000002000000
-    VectorActionSize: 
+      BranchSizes: 
+    VectorActionSize: 02000000
     VectorActionDescriptions: []
     VectorActionSpaceType: 1
     hasUpgradedBrainParametersWithActionSpec: 1
-  m_Model: {fileID: 5022602860645237092, guid: 58402003edaedfe4aa30831bb98cb860, type: 3}
+  m_Model: {fileID: 0}
   m_InferenceDevice: 0
-  m_BehaviorType: 2
+  m_BehaviorType: 1
   m_BehaviorName: SampleReturn
   TeamId: 0
   m_UseChildSensors: 1
@@ -195899,8 +195899,7 @@ MonoBehaviour:
     maxStep: 0
   hasUpgradedFromAgentParameters: 1
   MaxStep: 0
-  targetTransform: {fileID: 6693319703804326795, guid: f6d93519a60d5794591446085915955b,
-    type: 3}
+  targetTransform: {fileID: 1093005153}
   winMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
   loseMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
   defaultMaterial: {fileID: 2100000, guid: 13a5bc337dce099448d680ef96417035, type: 2}
@@ -195930,10 +195929,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2902496c0120472b90269f94a0aec7e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Record: 0
+  Record: 1
   NumStepsToRecord: 0
   DemonstrationName: Inference
-  DemonstrationDirectory: GAIL
+  DemonstrationDirectory: demo
 --- !u!199 &8314428391944900315
 ParticleSystemRenderer:
   serializedVersion: 6
